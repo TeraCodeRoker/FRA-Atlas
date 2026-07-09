@@ -1,0 +1,203 @@
+/* Forest Rights Assistant — floating chatbot, styled to match the FRA Atlas
+   design system (CSS custom properties from index.css), not a bolted-on widget. */
+
+.chatbot-root { position: fixed; right: 20px; bottom: 20px; z-index: 1100; }
+
+/* --- FAB --- */
+.chat-fab {
+  position: relative;
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(135deg, var(--gov-green), #0a5c26);
+  box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; justify-content: center;
+  transition: transform 0.15s ease;
+}
+.chat-fab:hover { transform: scale(1.06); }
+.chat-fab:active { transform: scale(0.97); }
+.chat-fab-pulse {
+  position: absolute; inset: -4px; border-radius: 50%;
+  border: 2px solid var(--gov-green);
+  animation: chat-pulse 2.2s ease-out infinite;
+}
+@keyframes chat-pulse {
+  0% { opacity: 0.6; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.35); }
+}
+
+/* --- Panel --- */
+.chat-panel {
+  width: 380px; max-width: calc(100vw - 32px);
+  height: 580px; max-height: calc(100vh - 100px);
+  display: flex; flex-direction: column;
+  background: var(--ivory);
+  border-radius: 14px;
+  border: 1px solid var(--gray-300);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  position: absolute; right: 0; bottom: 0;
+}
+
+.chat-panel-header {
+  flex-shrink: 0;
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, var(--gov-green), #0a5c26);
+  color: #fff;
+}
+.chat-panel-headtext { flex: 1; min-width: 0; }
+.chat-panel-title { font-size: 13.5px; font-weight: 700; line-height: 1.2; }
+.chat-panel-sub { font-size: 11px; color: rgba(255,255,255,0.75); margin-top: 2px; }
+.chat-icon-btn {
+  background: none; border: none; color: rgba(255,255,255,0.8);
+  padding: 5px; border-radius: 6px; display: flex; transition: all 0.15s;
+}
+.chat-icon-btn:hover { color: #fff; background: rgba(255,255,255,0.15); }
+
+/* --- Messages --- */
+.chat-messages { flex: 1; overflow-y: auto; padding: 14px 12px; min-height: 0; }
+.chat-row { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 14px; }
+.chat-row.user { justify-content: flex-end; }
+
+.chat-bubble {
+  font-size: 13px; line-height: 1.55;
+  border-radius: 14px;
+  padding: 10px 13px;
+  max-width: 84%;
+}
+.chat-bubble.user {
+  background: var(--gov-green); color: #fff;
+  border-bottom-right-radius: 4px;
+}
+.chat-bubble.bot {
+  background: #fff; color: var(--gray-900);
+  border: 1px solid var(--gray-100);
+  box-shadow: var(--shadow-sm);
+  border-bottom-left-radius: 4px;
+}
+.chat-bubble.typing { display: flex; gap: 4px; align-items: center; padding: 12px 15px; }
+.chat-typing-dot {
+  width: 6px; height: 6px; border-radius: 50%; background: var(--gov-green);
+  animation: chat-typing 1.1s infinite ease-in-out;
+}
+.chat-typing-dot:nth-child(2) { animation-delay: 0.15s; }
+.chat-typing-dot:nth-child(3) { animation-delay: 0.3s; }
+@keyframes chat-typing {
+  0%, 60%, 100% { opacity: 0.35; transform: translateY(0); }
+  30% { opacity: 1; transform: translateY(-2px); }
+}
+
+.chat-answer-col { flex: 1; min-width: 0; }
+.chat-para { margin: 0 0 6px; }
+.chat-para:last-child { margin-bottom: 0; }
+.chat-list { margin: 4px 0 6px 18px; padding: 0; }
+.chat-list li { margin-bottom: 3px; }
+
+.chat-explanation {
+  margin-top: 6px;
+  background: var(--gray-100);
+  border-left: 3px solid var(--navy);
+  border-radius: 0 8px 8px 0;
+  padding: 9px 12px;
+  font-size: 12.5px; line-height: 1.55;
+  color: var(--gray-700);
+}
+
+.chat-section-badges { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chat-section-badge {
+  font-size: 11px; font-weight: 600;
+  padding: 3px 10px; border-radius: 12px;
+  border: 1px solid var(--risk-excellent);
+  color: var(--risk-excellent);
+  background: var(--risk-excellent-bg);
+  transition: all 0.15s;
+}
+.chat-section-badge:hover { background: var(--risk-excellent); color: #fff; }
+
+.chat-suggestions { margin-top: 10px; }
+.chat-suggestions-label { font-size: 11px; color: var(--gray-500); margin: 0 0 5px 2px; }
+.chat-suggestion-item, .chat-qitem {
+  display: block; width: 100%; text-align: left;
+  font-size: 12px; color: var(--gray-700);
+  background: #fff; border: 1px solid var(--gray-300);
+  border-radius: 10px; padding: 8px 11px; margin-bottom: 5px;
+  transition: all 0.15s;
+}
+.chat-suggestion-item:hover, .chat-qitem:hover {
+  border-color: var(--risk-excellent); background: var(--risk-excellent-bg);
+}
+
+/* --- Question browser --- */
+.chat-qbrowser-wrap { flex-shrink: 0; border-top: 1px solid var(--gray-300); background: #fff; }
+.chat-qbrowser-toggle {
+  width: 100%; display: flex; align-items: center; justify-content: space-between;
+  background: none; border: none; padding: 10px 14px;
+  font-size: 11.5px; font-weight: 700; color: var(--gray-700);
+  text-transform: uppercase; letter-spacing: 0.03em;
+}
+.chat-qbrowser-toggle:hover { background: var(--gray-100); }
+.chat-qbrowser-panel { padding: 0 12px 12px; }
+.chat-qbrowser { display: flex; flex-direction: column; gap: 10px; }
+.chat-qcategories { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 3px; }
+.chat-qcat {
+  flex-shrink: 0; font-size: 11px; font-weight: 600; white-space: nowrap;
+  padding: 5px 11px; border-radius: 12px;
+  border: 1px solid var(--gray-300); background: #fff; color: var(--gray-700);
+  transition: all 0.15s;
+}
+.chat-qcat.active { background: var(--gov-green); border-color: var(--gov-green); color: #fff; }
+.chat-qcat:not(.active):hover { border-color: var(--gov-green); }
+.chat-qlist { display: flex; flex-direction: column; gap: 5px; max-height: 170px; overflow-y: auto; }
+
+.chat-panel-footer {
+  flex-shrink: 0; text-align: center;
+  font-size: 10.5px; color: var(--gray-500);
+  padding: 8px 14px; border-top: 1px solid var(--gray-100); background: #fff;
+}
+
+/* --- Section reference modal --- */
+.chat-modal-backdrop {
+  position: fixed; inset: 0; z-index: 1200;
+  background: rgba(26,26,46,0.55);
+  display: flex; align-items: center; justify-content: center; padding: 16px;
+}
+.chat-modal {
+  position: relative;
+  width: 100%; max-width: 460px;
+  background: #fff; border-radius: 14px; box-shadow: var(--shadow-lg);
+  padding: 22px;
+  animation: chat-modal-in 0.2s ease;
+}
+@keyframes chat-modal-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.chat-modal-close {
+  position: absolute; top: 14px; right: 14px;
+  background: none; border: none; color: var(--gray-500); padding: 4px; border-radius: 6px;
+}
+.chat-modal-close:hover { color: var(--gray-900); background: var(--gray-100); }
+.chat-modal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; padding-right: 24px; }
+.chat-modal-icon {
+  width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0;
+  background: var(--risk-excellent-bg); color: var(--risk-excellent);
+  display: flex; align-items: center; justify-content: center;
+}
+.chat-modal-title { font-size: 15.5px; font-weight: 700; color: var(--gray-900); line-height: 1.3; }
+.chat-modal-body {
+  background: var(--risk-excellent-bg);
+  border: 1px solid var(--risk-good-bg);
+  border-radius: 10px; padding: 14px;
+  font-size: 13px; line-height: 1.65; color: var(--gray-700);
+}
+.chat-modal-footnote { margin-top: 12px; text-align: center; font-size: 11px; color: var(--gray-500); }
+
+@media (max-width: 480px) {
+  .chatbot-root { right: 12px; bottom: 12px; }
+  .chat-panel { width: calc(100vw - 24px); height: calc(100vh - 90px); }
+  .chat-fab { width: 54px; height: 54px; }
+}
+
+/* The Map page's district detail panel occupies the same bottom-right corner
+   on narrow screens (see MapPage.css .detail-panel) — lift the FAB clear of it. */
+@media (max-width: 900px) {
+  .map-page-active .chatbot-root { bottom: 76px; }
+}

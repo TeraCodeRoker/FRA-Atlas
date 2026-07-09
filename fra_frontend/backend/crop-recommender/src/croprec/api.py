@@ -4,18 +4,20 @@ Endpoints
     GET  /health                 liveness probe
     GET  /crops                  the knowledge base (what the engine knows)
     POST /recommend              one district  -> ranked, explained crops
+    POST /recommend/auto         auto-fetch climate from NASA POWER
     POST /recommend/batch        many districts -> map keyed by district
-                                 (this is what the Web GIS choropleth consumes)
-
-Run locally:
-    pip install -r requirements.txt
-    uvicorn croprec.api:app --reload --app-dir src
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from nasa_power import DISTRICT_COORDS, get_nasa_power
+
 from typing import Dict, List, Optional
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -29,7 +31,6 @@ app = FastAPI(
     description="Water-aware, sustainability-conscious crop recommendations.",
 )
 
-# The Web GIS frontend is typically served from a different origin in dev.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -57,6 +58,14 @@ class ConditionsIn(BaseModel):
             season=self.season,
             temperature_c=self.temperature_c,
         )
+
+
+class AutoConditionsIn(BaseModel):
+    district: str = Field(..., examples=["bhiwani"])
+    groundwater: str = Field(..., examples=["semi-critical"])
+    irrigation_pct: float = Field(..., ge=0, le=100, examples=[40])
+    soil: str = Field(..., examples=["loam"])
+    season: str = Field(..., examples=["rabi"])
 
 
 class ReasonOut(BaseModel):
@@ -134,10 +143,30 @@ def recommend_one(payload: ConditionsIn) -> RecommendationOut:
     return _to_out(recommend(payload.to_conditions()))
 
 
+@app.post("/recommend/auto", response_model=RecommendationOut)
+def recommend_auto(payload: AutoConditionsIn) -> RecommendationOut:
+    district = payload.district.strip().lower()
+    if district not in DISTRICT_COORDS:
+        raise HTTPException(
+            status_code=400,
+            detail=f"District '{district}' not found. Available: {list(DISTRICT_COORDS.keys())}"
+        )
+    lat, lon = DISTRICT_COORDS[district]
+    rainfall_mm, temperature_c = get_nasa_power(lat, lon, payload.season)
+    cond = DistrictConditions(
+        district=payload.district.title(),
+        rainfall_mm=rainfall_mm,
+        groundwater=payload.groundwater,
+        irrigation_pct=payload.irrigation_pct,
+        soil=payload.soil,
+        season=payload.season,
+        temperature_c=temperature_c,
+    )
+    return _to_out(recommend(cond))
+
+
 @app.post("/recommend/batch", response_model=Dict[str, RecommendationOut])
 def recommend_batch(payload: List[ConditionsIn]) -> Dict[str, RecommendationOut]:
-    """Score many districts at once. Returned keyed by district name so the GIS
-    frontend can join each result straight onto its boundary polygon."""
     out: Dict[str, RecommendationOut] = {}
     for item in payload:
         out[item.district] = _to_out(recommend(item.to_conditions()))

@@ -4,7 +4,8 @@ This service is the **integration surface**. You do not embed the Python code in
 your frontend; your frontend (React, Vue, Angular, mobile, anything) calls these
 HTTP/JSON endpoints. The recommendation logic stays a backend service behind them.
 
-Base URL (dev): `http://127.0.0.1:8000`
+Base URL (dev): `http://127.0.0.1:8001` (kept off 8000 so it never collides with
+the main FRA Atlas Django API, which owns that port)
 Interactive docs (auto-generated): `GET /docs`
 Machine-readable schema: `GET /openapi.json` — you can auto-generate a typed
 client from this (e.g. `openapi-typescript`, `openapi-generator`) instead of
@@ -89,6 +90,19 @@ and `ml_score` are the two components behind it (show them if you want
 transparency). `reasons` is the explanation list — render `ok:true` as ✓ green,
 `ok:false` as ✕ red.
 
+### `POST /recommend/auto`
+Same as `/recommend`, but you don't supply `rainfall_mm` / `temperature_c` —
+the service fetches monthly climate normals from NASA POWER for the district's
+coordinates and the given season. Only the districts in `nasa_power.py`'s
+`DISTRICT_COORDS` table are supported today (a small pilot set); requesting an
+unlisted district returns `400`. Requires outbound internet access.
+
+**Request body**
+```json
+{ "district": "hisar", "groundwater": "critical", "irrigation_pct": 55, "soil": "sandy loam", "season": "rabi" }
+```
+Response shape is identical to `/recommend`.
+
 ### `POST /recommend/batch`
 Many districts at once. Body is an **array** of the same objects as `/recommend`.
 Response is an **object keyed by district name**, each value identical in shape to
@@ -110,7 +124,7 @@ visible district, then join each result onto its boundary polygon by the key.
 ## Calling it from a frontend
 
 ```js
-const res = await fetch("http://127.0.0.1:8000/recommend", {
+const res = await fetch("http://127.0.0.1:8001/recommend", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({

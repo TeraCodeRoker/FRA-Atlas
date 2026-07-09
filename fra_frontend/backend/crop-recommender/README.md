@@ -10,9 +10,10 @@ It is a **two-layer hybrid**:
    For each crop it scores water match, groundwater sustainability, soil
    compatibility, season, and temperature suitability. This layer alone gives a
    working, fully explainable recommender.
-2. **Optional ML layer** — a classifier trained on historical district records
-   refines the ranking as a weighted assist (`0.6 × rule + 0.4 × ML`). The
-   system runs perfectly without it; drop a trained model in and the same code
+2. **ML layer** — a `RandomForestClassifier` trained on `india_crop_dataset.csv`
+   (shipped as `models/model.joblib`) refines the ranking as a weighted assist
+   (`0.2 × rule + 0.8 × ML`). The rule engine still runs standalone if the
+   model file is ever removed; drop a trained model back in and the same code
    blends it in automatically.
 
 ```
@@ -41,8 +42,10 @@ python demo.py                      # pan-India worked examples
 python tests/test_engine.py         # test suite (also runs under pytest)
 
 # 2. Serve the API
-uvicorn croprec.api:app --reload --app-dir src
+# Port 8001 — the main FRA Atlas Django API already owns 8000 (see fra_backend).
+uvicorn croprec.api:app --reload --app-dir src --port 8001
 #   POST /recommend          one district
+#   POST /recommend/auto     one district, climate auto-fetched from NASA POWER
 #   POST /recommend/batch    many districts (the map consumes this)
 #   GET  /crops              the knowledge base
 #   GET  /health
@@ -108,7 +111,7 @@ Himalayan district. It keeps recommendations inside each crop's viable climate b
   accuracy alongside the model. On the synthetic demo the rule engine is hard to
   beat (the labels are derived from it); on real data the model earns its keep
   as a tie-breaker. Either way, the comparison is the point.
-- The `0.6 / 0.4` blend weight is a hyperparameter — tune it on validation data;
+- The `0.2 / 0.8` blend weight is a hyperparameter — tune it on validation data;
   don't treat it as fixed.
 
 ## Web GIS

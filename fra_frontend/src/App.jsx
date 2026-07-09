@@ -7,6 +7,7 @@ import DSS from './pages/DSS';
 import Reports from './pages/Reports';
 import FireForecast from './pages/FireForecast';
 import CropRecommender from './pages/CropRecommender';
+import ScenarioPlanning from './pages/ScenarioPlanning';
 import Login from './pages/Login';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { DataProvider } from './context/DataContext';
@@ -34,6 +35,7 @@ export default function App() {
               <Route path="dss" element={<DSS />} />
               <Route path="fire" element={<FireForecast />} />
               <Route path="crops" element={<CropRecommender />} />
+              <Route path="scenario-planning" element={<ScenarioPlanning />} />
               <Route path="reports" element={<Reports />} />
             </Route>
             <Route path="*" element={<Navigate to="/" replace />} />

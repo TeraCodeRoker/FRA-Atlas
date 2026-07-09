@@ -18,6 +18,19 @@ Backend must be running with CORS allowing the frontend origin
 
 **Demo sign-in:** `analyst` / `FraAtlas@2026`
 
+Crop Advisor is served by a separate FastAPI microservice at
+`backend/crop-recommender` (see its README) — run it on port 8001 alongside
+the Django API on 8000:
+
+```bash
+cd backend/crop-recommender
+pip install -r requirements.txt
+uvicorn croprec.api:app --reload --app-dir src --port 8001
+```
+
+If that service isn't running, the Crop Advisor page transparently falls back
+to a bundled local rule engine so the page still works.
+
 ## Architecture
 
 - `src/api/client.js` — fetch wrapper, JWT storage, transparent refresh, login/logout.

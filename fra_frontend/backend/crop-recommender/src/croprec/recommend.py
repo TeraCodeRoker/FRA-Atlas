@@ -16,7 +16,7 @@ from .explain import Reason, reasons_for
 from .knowledge_base import Crop, load_crops
 from .water import AvailableWater
 
-DEFAULT_WEIGHTS = (0.6, 0.4)  # (rule, ml); see README for why this is tunable
+DEFAULT_WEIGHTS = (0.2, 0.8)  # (rule, ml); see README for why this is tunable
 DEFAULT_MODEL_PATH = Path(__file__).resolve().parents[2] / "models" / "model.joblib"
 
 

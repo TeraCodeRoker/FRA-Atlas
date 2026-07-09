@@ -84,13 +84,10 @@ def test_season_flip_changes_ranking():
     kharif = recommend(DistrictConditions("D", 700, "safe", 60, "loam", "kharif", 28))
     assert [r.crop for r in rabi.top(3)] != [r.crop for r in kharif.top(3)]
 
-
 def test_pure_rule_when_no_model():
-    result = recommend(HISAR, model=None, ml_scores=None)
-    # No model dir shipped -> rule-only.
+    result = recommend(HISAR, model=None, ml_scores=None, model_path=Path("nonexistent/model.joblib"))
     assert result.used_ml is False
     assert all(r.ml_score is None for r in result.recommendations)
-
 
 def _run_standalone():
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]

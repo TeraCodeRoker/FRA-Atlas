@@ -100,7 +100,9 @@ export const FIRE_DRIVERS = [
 ];
 
 // ─── Crop Recommender ───────────────────────────────────────────
-export const CROP_API_BASE = 'http://127.0.0.1:8000';
+// Runs as its own FastAPI microservice, separate from the Django API
+// (VITE_API_BASE) — default port 8001 so the two never collide locally.
+export const CROP_API_BASE = import.meta.env.VITE_CROP_API_BASE || 'http://127.0.0.1:8001';
 
 export const GROUNDWATER_COLORS = {
   'safe':           '#1D9E75',
@@ -122,4 +124,4 @@ export const CROP_DISTRICTS = [
 
 export const SOIL_TYPES = ['sandy','sandy loam','loam','clay loam','clay'];
 export const GROUNDWATER_LEVELS = ['safe','semi-critical','critical','over-exploited'];
-export const SEASONS = ['rabi','kharif','zaid','annual'];
+export const SEASONS = ['rabi','kharif','annual'];

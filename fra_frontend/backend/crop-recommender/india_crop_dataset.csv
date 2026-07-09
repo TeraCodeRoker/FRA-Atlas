@@ -1,0 +1,301 @@
+year,rainfall_mm,irrigation_pct,temperature_c,groundwater,soil,season,crop
+2022,481,38,25,safe,sandy,rabi,Mustard
+2022,732,13,19,safe,sandy loam,zaid,Pearl millet (Bajra)
+2020,874,93,24,critical,clay loam,zaid,Pearl millet (Bajra)
+2015,1084,30,18,critical,loam,kharif,Cotton
+2016,544,21,21,semi-critical,loam,rabi,Mustard
+2017,344,78,32,safe,clay loam,zaid,Cotton
+2013,670,34,36,critical,sandy,zaid,Cotton
+2022,281,22,25,semi-critical,clay loam,rabi,Wheat
+2022,1179,36,29,critical,sandy,kharif,Rice
+2021,846,30,25,semi-critical,loam,zaid,Pearl millet (Bajra)
+2022,632,39,19,over-exploited,loam,zaid,Pearl millet (Bajra)
+2018,1016,50,36,safe,clay loam,kharif,Rice
+2018,446,27,26,safe,clay,zaid,Cotton
+2020,1398,84,31,semi-critical,sandy loam,kharif,Cotton
+2014,393,24,19,safe,sandy loam,zaid,Cotton
+2022,865,58,30,critical,clay loam,kharif,Cotton
+2020,811,24,39,critical,clay,kharif,Cotton
+2016,414,65,27,safe,sandy,zaid,Cotton
+2023,812,74,23,over-exploited,loam,zaid,Cotton
+2022,456,30,29,semi-critical,clay,zaid,Pearl millet (Bajra)
+2012,800,24,18,over-exploited,loam,zaid,Cotton
+2015,780,20,20,critical,sandy,rabi,Mustard
+2020,686,31,35,semi-critical,clay,rabi,Mustard
+2018,519,95,30,critical,clay loam,rabi,Mustard
+2020,1053,18,25,semi-critical,clay,kharif,Rice
+2020,207,90,20,safe,sandy,rabi,Mustard
+2012,1326,45,25,critical,sandy loam,kharif,Rice
+2020,448,62,33,safe,sandy,rabi,Wheat
+2022,1233,69,31,over-exploited,sandy,kharif,Pearl millet (Bajra)
+2022,362,53,30,over-exploited,sandy,zaid,Pearl millet (Bajra)
+2015,749,27,32,semi-critical,loam,rabi,Mustard
+2019,653,22,35,safe,clay,rabi,Mustard
+2012,370,72,31,semi-critical,clay loam,rabi,Mustard
+2012,202,43,30,over-exploited,clay loam,rabi,Wheat
+2016,1548,94,35,critical,sandy loam,kharif,Cotton
+2015,859,79,36,safe,loam,kharif,Rice
+2012,714,30,34,safe,clay,rabi,Wheat
+2013,269,40,39,semi-critical,clay,rabi,Mustard
+2015,383,94,31,critical,clay,zaid,Pearl millet (Bajra)
+2017,1485,50,40,safe,clay loam,kharif,Rice
+2014,768,19,28,safe,clay,zaid,Cotton
+2021,750,74,24,semi-critical,loam,rabi,Mustard
+2013,491,66,23,over-exploited,loam,rabi,Wheat
+2021,867,94,27,safe,sandy loam,zaid,Pearl millet (Bajra)
+2016,766,44,22,semi-critical,sandy loam,rabi,Mustard
+2023,1503,43,38,semi-critical,loam,kharif,Rice
+2012,483,10,19,semi-critical,sandy loam,rabi,Wheat
+2022,1559,80,32,critical,clay,kharif,Rice
+2012,352,14,35,over-exploited,clay,rabi,Mustard
+2020,330,49,19,semi-critical,sandy,rabi,Wheat
+2017,305,81,29,over-exploited,clay loam,rabi,Mustard
+2021,542,32,23,over-exploited,sandy,zaid,Pearl millet (Bajra)
+2014,721,41,39,semi-critical,sandy,zaid,Cotton
+2018,427,68,24,semi-critical,sandy loam,rabi,Wheat
+2015,608,45,28,over-exploited,loam,rabi,Mustard
+2017,849,13,28,safe,loam,zaid,Cotton
+2014,339,86,21,semi-critical,loam,zaid,Cotton
+2018,694,34,36,semi-critical,clay loam,zaid,Pearl millet (Bajra)
+2012,672,18,31,over-exploited,loam,zaid,Pearl millet (Bajra)
+2021,927,74,27,semi-critical,clay loam,kharif,Cotton
+2017,1102,26,35,safe,clay loam,kharif,Cotton
+2022,882,61,27,semi-critical,sandy,zaid,Pearl millet (Bajra)
+2016,1240,87,36,critical,clay loam,kharif,Rice
+2019,1018,70,34,critical,sandy loam,kharif,Cotton
+2022,727,91,39,critical,sandy,rabi,Wheat
+2015,530,28,24,safe,sandy loam,zaid,Cotton
+2019,766,90,31,critical,clay loam,zaid,Pearl millet (Bajra)
+2019,951,10,38,over-exploited,sandy,kharif,Rice
+2018,730,16,32,critical,sandy,rabi,Mustard
+2019,743,86,35,semi-critical,clay loam,rabi,Wheat
+2021,861,30,32,critical,clay loam,zaid,Cotton
+2019,1452,76,26,semi-critical,sandy loam,kharif,Rice
+2016,1530,40,27,semi-critical,loam,kharif,Rice
+2020,354,59,25,critical,sandy loam,rabi,Mustard
+2013,1138,69,35,semi-critical,sandy loam,kharif,Pearl millet (Bajra)
+2018,1512,83,18,semi-critical,sandy,kharif,Cotton
+2017,1229,79,35,critical,sandy loam,kharif,Pearl millet (Bajra)
+2019,646,13,33,semi-critical,clay loam,rabi,Wheat
+2023,330,78,37,safe,clay loam,rabi,Wheat
+2021,385,64,38,safe,clay loam,zaid,Pearl millet (Bajra)
+2014,588,37,28,semi-critical,loam,rabi,Wheat
+2018,1058,70,20,safe,clay,kharif,Pearl millet (Bajra)
+2012,1465,93,20,safe,sandy,kharif,Rice
+2015,356,26,25,semi-critical,sandy,rabi,Mustard
+2021,462,31,29,critical,sandy,rabi,Wheat
+2014,1392,49,18,critical,clay loam,kharif,Rice
+2018,377,90,36,safe,loam,zaid,Pearl millet (Bajra)
+2022,879,54,19,semi-critical,loam,zaid,Pearl millet (Bajra)
+2013,312,72,31,safe,loam,zaid,Cotton
+2022,956,32,31,critical,loam,kharif,Cotton
+2021,776,85,31,semi-critical,sandy loam,zaid,Cotton
+2013,1049,82,32,critical,clay loam,kharif,Pearl millet (Bajra)
+2017,532,72,23,safe,loam,rabi,Wheat
+2017,1518,81,26,safe,sandy loam,kharif,Cotton
+2013,700,40,35,critical,clay loam,rabi,Wheat
+2019,501,61,25,critical,loam,rabi,Mustard
+2022,784,77,35,semi-critical,clay,zaid,Cotton
+2017,1264,49,26,semi-critical,sandy,kharif,Cotton
+2023,322,33,35,safe,clay loam,rabi,Wheat
+2016,402,47,24,safe,sandy loam,zaid,Cotton
+2016,480,16,19,critical,sandy loam,rabi,Mustard
+2022,812,46,36,semi-critical,clay loam,kharif,Rice
+2017,458,24,33,over-exploited,clay loam,rabi,Mustard
+2019,355,82,22,over-exploited,sandy,rabi,Mustard
+2015,431,58,34,semi-critical,clay loam,rabi,Wheat
+2016,612,89,36,safe,sandy,zaid,Cotton
+2015,570,20,39,safe,sandy loam,zaid,Pearl millet (Bajra)
+2020,202,67,31,critical,clay loam,rabi,Mustard
+2016,495,46,40,critical,clay loam,rabi,Mustard
+2013,570,85,38,critical,sandy loam,zaid,Pearl millet (Bajra)
+2018,352,28,26,safe,sandy loam,rabi,Mustard
+2016,749,69,21,critical,clay loam,zaid,Cotton
+2016,748,86,20,safe,clay loam,zaid,Cotton
+2023,1056,21,18,safe,clay,kharif,Cotton
+2021,790,32,19,semi-critical,clay loam,rabi,Wheat
+2016,703,70,20,semi-critical,loam,rabi,Wheat
+2017,464,62,28,critical,loam,zaid,Pearl millet (Bajra)
+2022,837,21,32,semi-critical,loam,kharif,Cotton
+2013,801,79,39,semi-critical,sandy,kharif,Cotton
+2015,810,66,38,critical,sandy loam,zaid,Cotton
+2016,594,72,32,safe,clay,zaid,Pearl millet (Bajra)
+2015,618,11,35,critical,sandy,zaid,Pearl millet (Bajra)
+2015,320,29,38,semi-critical,loam,rabi,Wheat
+2020,725,70,33,safe,clay,zaid,Cotton
+2014,1413,27,34,over-exploited,loam,kharif,Rice
+2018,1073,46,18,critical,clay,kharif,Cotton
+2021,452,78,32,semi-critical,loam,zaid,Cotton
+2020,766,34,28,over-exploited,sandy loam,zaid,Cotton
+2021,1594,15,31,semi-critical,clay loam,kharif,Rice
+2023,1479,29,38,semi-critical,sandy,kharif,Pearl millet (Bajra)
+2014,402,22,32,semi-critical,clay loam,zaid,Cotton
+2012,719,29,38,safe,loam,zaid,Pearl millet (Bajra)
+2017,382,78,28,semi-critical,loam,zaid,Cotton
+2022,854,89,19,safe,loam,zaid,Cotton
+2015,744,91,21,critical,sandy,zaid,Pearl millet (Bajra)
+2019,229,51,19,critical,loam,rabi,Wheat
+2017,949,77,25,semi-critical,sandy loam,kharif,Pearl millet (Bajra)
+2014,591,40,37,semi-critical,clay,rabi,Mustard
+2014,460,42,32,critical,clay loam,rabi,Wheat
+2016,375,54,32,over-exploited,loam,zaid,Pearl millet (Bajra)
+2022,1056,48,32,safe,clay loam,kharif,Cotton
+2019,590,55,36,critical,loam,rabi,Mustard
+2012,581,82,18,over-exploited,sandy,zaid,Cotton
+2021,593,87,25,over-exploited,sandy loam,zaid,Cotton
+2022,340,22,38,over-exploited,sandy,rabi,Wheat
+2016,1393,26,29,safe,loam,kharif,Rice
+2017,479,26,24,critical,loam,zaid,Cotton
+2020,468,71,26,over-exploited,loam,zaid,Cotton
+2023,1279,28,20,critical,sandy loam,kharif,Rice
+2022,870,21,29,critical,sandy,zaid,Cotton
+2016,765,43,29,critical,loam,zaid,Pearl millet (Bajra)
+2013,782,89,18,over-exploited,clay,zaid,Pearl millet (Bajra)
+2017,364,69,38,over-exploited,loam,zaid,Pearl millet (Bajra)
+2022,943,14,19,semi-critical,clay loam,kharif,Rice
+2013,750,59,22,semi-critical,clay,rabi,Mustard
+2018,724,22,38,over-exploited,clay,zaid,Pearl millet (Bajra)
+2018,1506,37,29,semi-critical,sandy loam,kharif,Rice
+2017,757,55,38,safe,loam,rabi,Wheat
+2015,293,37,39,critical,clay,rabi,Wheat
+2012,449,82,22,safe,clay,rabi,Wheat
+2015,538,28,28,critical,clay,zaid,Pearl millet (Bajra)
+2012,933,42,35,critical,sandy,kharif,Rice
+2022,215,40,29,critical,sandy,rabi,Mustard
+2014,929,77,31,safe,sandy,kharif,Rice
+2019,1325,23,36,semi-critical,sandy loam,kharif,Pearl millet (Bajra)
+2021,669,13,38,safe,clay loam,rabi,Wheat
+2018,910,66,33,safe,sandy,kharif,Cotton
+2017,367,45,22,critical,clay,zaid,Pearl millet (Bajra)
+2020,690,77,37,semi-critical,clay,zaid,Cotton
+2021,1518,93,21,critical,clay,kharif,Rice
+2023,662,62,25,semi-critical,clay loam,rabi,Wheat
+2018,897,64,28,semi-critical,loam,kharif,Cotton
+2017,268,20,20,safe,sandy,rabi,Wheat
+2023,433,17,35,critical,clay,zaid,Cotton
+2020,925,55,31,over-exploited,clay loam,kharif,Cotton
+2023,519,23,29,critical,sandy loam,rabi,Wheat
+2014,529,54,21,over-exploited,loam,zaid,Cotton
+2013,1031,81,31,over-exploited,clay,kharif,Cotton
+2021,573,33,18,semi-critical,loam,zaid,Pearl millet (Bajra)
+2017,985,82,22,critical,sandy,kharif,Rice
+2014,393,37,34,semi-critical,clay loam,zaid,Pearl millet (Bajra)
+2017,519,82,28,critical,sandy,rabi,Wheat
+2014,283,66,26,critical,clay loam,rabi,Mustard
+2021,1079,75,24,safe,clay loam,kharif,Pearl millet (Bajra)
+2013,1494,72,36,semi-critical,loam,kharif,Cotton
+2012,256,36,18,semi-critical,sandy loam,rabi,Wheat
+2014,1135,10,21,semi-critical,clay loam,kharif,Pearl millet (Bajra)
+2014,745,39,40,semi-critical,loam,rabi,Wheat
+2013,843,12,31,semi-critical,sandy,kharif,Cotton
+2017,887,91,30,semi-critical,sandy,zaid,Cotton
+2018,375,68,37,over-exploited,loam,rabi,Wheat
+2013,1049,85,31,semi-critical,sandy,kharif,Rice
+2018,1147,52,25,critical,sandy,kharif,Cotton
+2020,843,34,34,over-exploited,loam,zaid,Pearl millet (Bajra)
+2017,541,28,21,semi-critical,sandy loam,zaid,Pearl millet (Bajra)
+2021,381,73,38,semi-critical,clay,rabi,Mustard
+2021,1378,91,38,over-exploited,loam,kharif,Cotton
+2022,1250,70,20,semi-critical,loam,kharif,Rice
+2016,660,19,34,semi-critical,clay loam,zaid,Pearl millet (Bajra)
+2012,493,92,20,over-exploited,sandy,rabi,Wheat
+2021,773,80,36,over-exploited,sandy,zaid,Cotton
+2019,629,70,37,semi-critical,sandy,zaid,Pearl millet (Bajra)
+2019,286,92,34,safe,sandy loam,rabi,Wheat
+2023,1336,88,34,safe,loam,kharif,Pearl millet (Bajra)
+2016,1593,86,28,safe,loam,kharif,Pearl millet (Bajra)
+2013,1371,59,39,semi-critical,clay,kharif,Rice
+2014,1396,28,39,over-exploited,loam,kharif,Rice
+2022,432,20,37,semi-critical,clay loam,zaid,Cotton
+2022,1486,77,40,safe,clay loam,kharif,Rice
+2020,1171,33,27,over-exploited,loam,kharif,Rice
+2019,340,19,22,semi-critical,sandy,rabi,Mustard
+2020,644,26,37,critical,sandy loam,zaid,Pearl millet (Bajra)
+2014,648,62,19,semi-critical,sandy loam,rabi,Mustard
+2019,759,78,25,safe,clay loam,zaid,Cotton
+2015,1384,69,32,critical,clay loam,kharif,Cotton
+2020,465,87,24,safe,loam,zaid,Cotton
+2012,680,23,35,critical,clay,zaid,Cotton
+2013,1581,44,23,semi-critical,clay,kharif,Rice
+2014,1027,54,32,over-exploited,clay loam,kharif,Rice
+2012,1182,59,25,over-exploited,loam,kharif,Cotton
+2015,301,93,40,semi-critical,sandy loam,rabi,Wheat
+2014,683,27,40,critical,clay loam,rabi,Wheat
+2019,381,42,18,safe,sandy loam,zaid,Pearl millet (Bajra)
+2020,413,40,27,semi-critical,sandy,zaid,Cotton
+2015,1437,18,32,safe,clay loam,kharif,Cotton
+2021,827,40,36,critical,loam,zaid,Pearl millet (Bajra)
+2018,446,63,36,safe,sandy,rabi,Wheat
+2020,1338,74,35,critical,clay,kharif,Rice
+2020,681,91,19,semi-critical,loam,rabi,Wheat
+2016,665,54,20,safe,sandy,zaid,Pearl millet (Bajra)
+2021,436,55,19,semi-critical,sandy loam,zaid,Cotton
+2022,1290,33,38,over-exploited,sandy,kharif,Cotton
+2023,1100,15,24,critical,sandy,kharif,Rice
+2017,1207,70,35,semi-critical,sandy loam,kharif,Cotton
+2016,1471,44,28,safe,loam,kharif,Rice
+2018,1250,53,30,over-exploited,clay loam,kharif,Cotton
+2023,1331,20,26,critical,sandy,kharif,Pearl millet (Bajra)
+2018,858,51,27,safe,loam,zaid,Pearl millet (Bajra)
+2022,1256,64,37,safe,clay loam,kharif,Pearl millet (Bajra)
+2017,1544,88,29,over-exploited,loam,kharif,Rice
+2022,615,75,29,over-exploited,sandy loam,rabi,Mustard
+2012,235,18,22,safe,loam,rabi,Wheat
+2017,833,29,37,critical,loam,kharif,Cotton
+2017,1387,77,22,semi-critical,loam,kharif,Rice
+2022,916,33,18,semi-critical,clay loam,kharif,Rice
+2020,466,67,40,safe,clay,rabi,Wheat
+2016,504,27,21,over-exploited,clay loam,zaid,Cotton
+2014,389,50,39,critical,sandy,zaid,Cotton
+2020,607,91,23,safe,loam,zaid,Cotton
+2020,405,40,22,critical,sandy,rabi,Mustard
+2017,778,26,35,critical,sandy,zaid,Cotton
+2013,1534,77,33,semi-critical,clay loam,kharif,Pearl millet (Bajra)
+2021,524,19,38,semi-critical,clay,rabi,Mustard
+2017,332,74,31,over-exploited,sandy,rabi,Mustard
+2013,611,30,23,semi-critical,sandy loam,zaid,Pearl millet (Bajra)
+2017,380,35,26,critical,clay,zaid,Cotton
+2016,746,74,20,critical,clay,rabi,Wheat
+2021,545,15,36,over-exploited,sandy,rabi,Mustard
+2013,415,63,36,critical,sandy,rabi,Wheat
+2019,609,41,33,over-exploited,clay loam,zaid,Cotton
+2016,1505,30,19,semi-critical,clay loam,kharif,Rice
+2019,347,50,28,critical,loam,rabi,Wheat
+2018,727,23,35,semi-critical,clay loam,rabi,Wheat
+2013,1053,22,22,safe,clay loam,kharif,Pearl millet (Bajra)
+2021,963,83,28,critical,sandy loam,kharif,Rice
+2014,1278,49,33,semi-critical,sandy,kharif,Cotton
+2018,546,84,24,semi-critical,sandy,zaid,Cotton
+2016,1469,70,39,semi-critical,sandy,kharif,Cotton
+2013,1070,61,29,semi-critical,clay loam,kharif,Rice
+2012,671,46,35,safe,clay,zaid,Pearl millet (Bajra)
+2019,421,22,22,semi-critical,loam,zaid,Cotton
+2020,1003,75,37,semi-critical,sandy,kharif,Rice
+2012,541,76,33,semi-critical,clay,rabi,Mustard
+2020,526,60,23,over-exploited,loam,rabi,Wheat
+2021,1321,72,35,critical,loam,kharif,Cotton
+2019,539,24,39,over-exploited,clay,rabi,Wheat
+2016,785,93,26,critical,clay,zaid,Pearl millet (Bajra)
+2021,797,31,33,semi-critical,clay,rabi,Mustard
+2018,232,24,36,safe,clay loam,rabi,Mustard
+2017,1222,36,40,semi-critical,clay,kharif,Rice
+2019,441,36,34,critical,clay loam,zaid,Pearl millet (Bajra)
+2020,977,78,32,semi-critical,loam,kharif,Pearl millet (Bajra)
+2022,795,41,24,semi-critical,loam,zaid,Cotton
+2015,1521,72,24,semi-critical,loam,kharif,Pearl millet (Bajra)
+2020,594,83,21,critical,clay loam,zaid,Cotton
+2018,1097,46,19,over-exploited,sandy,kharif,Rice
+2017,1062,37,33,safe,clay,kharif,Cotton
+2016,440,88,21,critical,sandy loam,zaid,Cotton
+2015,438,22,19,semi-critical,clay loam,rabi,Mustard
+2013,305,30,35,semi-critical,clay loam,zaid,Pearl millet (Bajra)
+2019,594,46,28,critical,sandy,zaid,Pearl millet (Bajra)
+2022,847,32,19,semi-critical,sandy loam,zaid,Pearl millet (Bajra)
+2012,990,14,27,safe,clay,kharif,Pearl millet (Bajra)
+2021,491,92,32,semi-critical,clay loam,rabi,Wheat
+2014,579,24,24,semi-critical,clay loam,zaid,Cotton
+2022,990,53,18,critical,clay,kharif,Cotton
+2022,615,75,31,semi-critical,clay loam,rabi,Mustard
+2022,343,51,33,over-exploited,sandy,rabi,Mustard
+2016,1257,52,26,semi-critical,clay,kharif,Rice
+2012,1168,40,40,safe,sandy,kharif,Cotton

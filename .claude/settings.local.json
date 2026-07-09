@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/zips\")",
+      "Read(//c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/**)",
+      "Bash(unzip -o -q \"C:\\\\Users\\\\rohai\\\\Downloads\\\\crop_recommender new.zip\" -d crop_recommender_new)",
+      "Bash(unzip -o -q \"C:\\\\Users\\\\rohai\\\\Downloads\\\\Chatbot\\(1\\).zip\" -d chatbot)",
+      "Bash(unzip -o -q \"C:\\\\Users\\\\rohai\\\\Downloads\\\\Future_Analysis_Model\\(1\\).zip\" -d future_analysis)",
+      "Bash(cd \"/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/zips\" && echo \"=== crop_recommender_new ===\" && find crop_recommender_new -maxdepth 4 | sort && echo \"=== chatbot ===\" && find chatbot -maxdepth 4 | sort && echo \"=== future_analysis ===\" && find future_analysis -maxdepth 4 | sort)",
+      "Bash(python3 -c ' *)",
+      "Bash(awk -F, 'NR==1{for\\(i=1;i<=NF;i++\\) if\\($i==\\\\\"season\\\\\"\\) c=i} NR>1{print $c}' india_crop_dataset.csv)",
+      "Bash(cat entrypoint.sh)",
+      "Bash(cat docker-compose.yml)",
+      "Bash(cat gunicorn.conf.py)",
+      "Bash(npm run *)",
+      "Bash(python -c \"import django\")",
+      "Bash(pip show *)",
+      "Bash(python -m venv \"/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/croprec_venv\")",
+      "Bash(/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/croprec_venv/Scripts/python.exe -m pip install -q -r requirements.txt)",
+      "Bash(/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/croprec_venv/Scripts/python.exe -m pytest tests/ -q)",
+      "Bash(/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/croprec_venv/Scripts/python.exe -m pytest tests/ test_recommend.py -q)",
+      "Bash(/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/croprec_venv/Scripts/python.exe -m uvicorn croprec.api:app --app-dir src --port 8001)",
+      "Bash(disown)",
+      "Bash(curl -s http://127.0.0.1:8001/health)",
+      "Bash(curl -s -X POST http://127.0.0.1:8001/recommend -H \"Content-Type: application/json\" -d '{\"district\":\"Hisar \\(Haryana\\)\",\"rainfall_mm\":450,\"groundwater\":\"critical\",\"irrigation_pct\":55,\"soil\":\"sandy loam\",\"season\":\"rabi\",\"temperature_c\":22}')",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://127.0.0.1:8001/health --max-time 3)",
+      "Bash(taskkill //F //IM uvicorn.exe)",
+      "Bash(taskkill //F //FI \"WINDOWTITLE eq *uvicorn*\")",
+      "Bash(netstat -ano)",
+      "Bash(cp \"/c/Users/rohai/AppData/Local/Temp/claude/C--Users-rohai-Downloads-Fra-Atlas/54e6f19b-a439-4d16-bdac-c4f807becfbd/scratchpad/zips/chatbot/fra-project/src/data/fra.js\" \"C:\\\\Users\\\\rohai\\\\Downloads\\\\Fra Atlas\\\\fra_frontend\\\\src\\\\data\\\\fraChatbotData.js\" *)",
+      "Bash(xargs rm -rf)",
+      "Bash(curl -s http://127.0.0.1:8001/crops)",
+      "Bash(git add *)",
+      "Bash(taskkill //F //PID 8668)"
+    ]
+  }
+}

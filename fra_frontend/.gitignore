@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# crop-recommender (vendored Python microservice)
+backend/crop-recommender/**/__pycache__/
+backend/crop-recommender/*.pyc
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

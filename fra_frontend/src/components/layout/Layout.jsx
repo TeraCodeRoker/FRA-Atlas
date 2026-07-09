@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import { NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Map, BarChart2, Target, FileText, Home, Menu, X, Flame, Sprout, LogOut } from 'lucide-react';
+import { Map, BarChart2, Target, FileText, Home, Menu, X, Flame, Sprout, TrendingUp, LogOut } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import ChatbotWidget from '../chatbot/ChatbotWidget';
 import './Layout.css';
 
 const NAV = [
@@ -11,6 +12,7 @@ const NAV = [
   { to: '/dss', icon: Target, label: 'DSS' },
   { to: '/fire', icon: Flame, label: 'Fire Alert' },
   { to: '/crops', icon: Sprout, label: 'Crop Advisor' },
+  { to: '/scenario-planning', icon: TrendingUp, label: 'Scenario Planning' },
   { to: '/reports', icon: FileText, label: 'Reports' },
 ];
 
@@ -36,7 +38,7 @@ export default function Layout() {
   }
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${isMapPage ? 'map-page-active' : ''}`}>
       {/* Utility Bar */}
       <div className="utility-bar">
         <div className="utility-inner">
@@ -99,6 +101,16 @@ export default function Layout() {
               </NavLink>
             ))}
           </nav>
+
+          <button
+            type="button"
+            className="header-signout"
+            onClick={signOut}
+            title="Sign out of FRA Atlas"
+          >
+            <LogOut size={15} />
+            <span className="header-signout-label">Sign out</span>
+          </button>
 
           <button className="hamburger" onClick={() => setMenuOpen(o => !o)} aria-label="Toggle menu">
             {menuOpen ? <X size={20} /> : <Menu size={20} />}
@@ -165,6 +177,8 @@ export default function Layout() {
           </div>
         </footer>
       )}
+
+      <ChatbotWidget />
     </div>
   );
 }

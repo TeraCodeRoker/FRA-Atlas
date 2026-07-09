@@ -5,6 +5,7 @@ PyYAML>=6.0
 fastapi>=0.110
 uvicorn[standard]>=0.29
 pydantic>=2.6
+requests>=2.31   # NASA POWER auto-fetch (croprec.api /recommend/auto)
 
 # Optional ML layer (train.py)
 scikit-learn>=1.4
